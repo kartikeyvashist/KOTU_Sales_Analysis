@@ -1,0 +1,30 @@
+﻿Shape (rows, Columns): (1284, 9)
+
+Column Names:
+['Sku', 'Item Name', 'Color', 'Unit', 'Category_id', 'Category_name', 'Quantity Sold', 'Total Sales Amount', 'Branch Name']
+
+Column info:
+<class 'pandas.DataFrame'>
+RangeIndex: 1284 entries, 0 to 1283
+Data columns (total 9 columns):
+ #   Column              Non-Null Count  Dtype  
+---  ------              --------------  -----  
+ 0   Sku                 1284 non-null   str    
+ 1   Item Name           1284 non-null   str    
+ 2   Color               435 non-null    str    
+ 3   Unit                1284 non-null   str    
+ 4   Category_id         1284 non-null   int64  
+ 5   Category_name       1284 non-null   str    
+ 6   Quantity Sold       1284 non-null   int64  
+ 7   Total Sales Amount  1284 non-null   float64
+ 8   Branch Name         1284 non-null   str    
+dtypes: float64(1), int64(2), str(6)
+memory usage: 90.4 KB
+
+First 5 rows:
+          Sku                                         Item Name Color Unit          Category_id                   Category_name  Quantity Sold  Total Sales Amount Branch Name
+0  FTSP-30X41   FLEECE TRACK SUIT PANT (U) - Non Branding-30x41   NaN  Pcs  2036182000029572073  Non Branding Fleece track pant              5              3470.0       Noida
+1  FTSP-30X41   FLEECE TRACK SUIT PANT (U) - Non Branding-30x41   NaN  Pcs  2036182000029572073  Non Branding Fleece track pant              2              1454.0   Faridabad
+2  FTSP-28X40   FLEECE TRACK SUIT PANT (U) - Non Branding-28x40   NaN  Pcs  2036182000029572073  Non Branding Fleece track pant             10              7600.0   Faridabad
+3  FTSP-28X40   FLEECE TRACK SUIT PANT (U) - Non Branding-28x40   NaN  Pcs  2036182000029572073  Non Branding Fleece track pant              1               694.0    Gurugram
+4  FTSP-26X37   FLEECE TRACK SUIT PANT (U) - Non Branding-26x37   NaN  Pcs  2036182000029572073  Non Branding Fleece track pant             16             12094.0   Faridabad

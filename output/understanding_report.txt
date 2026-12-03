@@ -1,0 +1,68 @@
+﻿Unique values per column:
+Sku                    479
+Item Name              479
+Color                    4
+Unit                     2
+Category_id             18
+Category_name           18
+Quantity Sold          223
+Total Sales Amount    1099
+Branch Name              3
+dtype: int64
+
+Value counts for Branch Name:
+Branch Name
+Faridabad    459
+Noida        433
+Gurugram     392
+Name: count, dtype: int64
+
+Value counts for Unit:
+Unit
+Pcs    739
+pcs    545
+Name: count, dtype: int64
+
+Value counts for Color:
+Color
+NaN       849
+Yellow    111
+Red       109
+Blue      108
+Green     107
+Name: count, dtype: int64
+
+Rows per category:
+Category_name
+ Sweatshirt                       164
+ House T-Shirt F/S                138
+ House T-Shirt H/S                133
+ Formal trouser                   121
+ Fullsleeve Formal Shirt          116
+ Halfsleeve Formal Shirt          108
+ Fullsleeve Jacket                 97
+ Fleece Track pant                 67
+ Track pant Summer                 62
+ Track Shorts                      57
+Shoes                              55
+ Skirt                             52
+ Sleeveless Jacket                 39
+ Socks                             21
+ Belt                              18
+Blazer                             18
+Non Branding Fleece track pant     12
+Tie                                 6
+Name: count, dtype: int64
+
+Numeric summary:
+       Quantity Sold  Total Sales Amount
+count    1284.000000         1284.000000
+mean       73.371495        35211.234595
+std       180.216181        56605.212050
+min         1.000000            0.000000
+25%         9.000000         6375.000000
+50%        31.000000        19856.000000
+75%        63.000000        40097.250000
+max      2378.000000       734846.000000
+
+Rows where the same SKU + Branch appears again: 0

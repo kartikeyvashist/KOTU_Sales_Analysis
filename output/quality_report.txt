@@ -1,0 +1,46 @@
+﻿Exact duplicate rows: 0
+
+Values with leading/trailing spaces:
+  Sku: 0
+  Item Name: 1229
+  Color: 0
+  Unit: 0
+  Category_name: 1193
+  Branch Name: 1284
+
+Rows with Total Sales Amount = 0: 1
+              Sku                      Item Name Color Unit          Category_id       Category_name  Quantity Sold  Total Sales Amount Branch Name
+682  S-TS-FS-B-XL   House T-Shirt F/S (U)XL/Blue  Blue  Pcs  2036182000029555995   House T-Shirt F/S              1                 0.0    Gurugram
+
+Max item names per SKU: 1
+Max categories per SKU: 1
+
+Top 5 rows by Quantity Sold:
+               Sku                        Item Name Color Unit          Category_id       Category_name  Quantity Sold  Total Sales Amount Branch Name
+240   SOCKS-CTN-5L    SOCKS CTN/LYC (U) - UNISEX 5L   NaN  pcs  2036182000029559956               Socks           2378            195628.0   Faridabad
+244   SOCKS-CTN-4M    SOCKS CTN/LYC (U) - UNISEX 4M   NaN  pcs  2036182000029559956               Socks           2288            197500.0   Faridabad
+238  SOCKS-CTN-6XL   SOCKS CTN/LYC (U) - UNISEX 6XL   NaN  pcs  2036182000029559956               Socks           1688            129480.0   Faridabad
+151     S-TP-26X37             Track Pant (U)-26X37   NaN  Pcs  2036182000029571009   Track pant Summer           1635            734846.0   Faridabad
+247   SOCKS-CTN-3S    SOCKS CTN/LYC (U) - UNISEX 3S   NaN  pcs  2036182000029559956               Socks           1543            138626.0   Faridabad
+
+Rows per category and colour:
+Color                           Blank  Blue  Green  Red  Yellow
+Category_name                                                  
+ Belt                              18     0      0    0       0
+ Fleece Track pant                 67     0      0    0       0
+ Formal trouser                   121     0      0    0       0
+ Fullsleeve Formal Shirt          116     0      0    0       0
+ Fullsleeve Jacket                 97     0      0    0       0
+ Halfsleeve Formal Shirt          108     0      0    0       0
+ House T-Shirt F/S                  0    35     32   35      36
+ House T-Shirt H/S                  0    31     36   33      33
+ Skirt                             52     0      0    0       0
+ Sleeveless Jacket                 39     0      0    0       0
+ Socks                             21     0      0    0       0
+ Sweatshirt                         0    42     39   41      42
+ Track Shorts                      57     0      0    0       0
+ Track pant Summer                 62     0      0    0       0
+Blazer                             18     0      0    0       0
+Non Branding Fleece track pant     12     0      0    0       0
+Shoes                              55     0      0    0       0
+Tie                                 6     0      0    0       0

@@ -1,0 +1,106 @@
+﻿Q1. Top 10 SKUs by quantity sold:
+              sku                        item_name      category_name  quantity_sold
+0    SOCKS-CTN-4M    SOCKS CTN/LYC (U) - UNISEX 4M              Socks           3981
+1    SOCKS-CTN-5L    SOCKS CTN/LYC (U) - UNISEX 5L              Socks           3931
+2   SOCKS-CTN-6XL   SOCKS CTN/LYC (U) - UNISEX 6XL              Socks           3128
+3    SOCKS-CTN-3S    SOCKS CTN/LYC (U) - UNISEX 3S              Socks           2701
+4      S-TP-26X37             Track Pant (U)-26X37  Track pant Summer           2620
+5      S-TP-22X29             Track Pant (U)-22X29  Track pant Summer           2515
+6      S-TP-28X40            Track Pant (U)- 28X40  Track pant Summer           2223
+7      S-TP-24X33             Track Pant (U)-24X33  Track pant Summer           2200
+8  SOCKS-CTN-7XXL  SOCKS CTN/LYC (U) - UNISEX 7XXL              Socks           2160
+9      S-TP-20X25             Track Pant (U)-20X25  Track pant Summer           1734
+
+Tie check (10th and 11th place):
+              sku                       item_name      category_name  quantity_sold
+9      S-TP-20X25            Track Pant (U)-20X25  Track pant Summer           1734
+10  SOCKS-CTN-2XS  SOCKS CTN/LYC (U) - UNISEX 2XS              Socks           1724
+
+Q2. Total sales by branch:
+  branch_name  total_sales_amount
+0   Faridabad         19591496.11
+2       Noida         14350518.68
+1     Gurgaon         11269210.43
+
+Overall total: 45211225.22
+Sum of branches: 45211225.22
+
+Results saved to the output folder.
+
+Q3 check: quantity by category and colour:
+        category_name   color  quantity_sold
+3   House T-Shirt F/S  Yellow           1481
+2   House T-Shirt F/S     Red           1366
+0   House T-Shirt F/S    Blue           1351
+1   House T-Shirt F/S   Green           1287
+5   House T-Shirt H/S   Green            993
+4   House T-Shirt H/S    Blue            992
+7   House T-Shirt H/S  Yellow            974
+6   House T-Shirt H/S     Red            926
+10         Sweatshirt     Red           1954
+11         Sweatshirt  Yellow           1786
+8          Sweatshirt    Blue           1749
+9          Sweatshirt   Green           1538
+
+Q3. Best-selling colour per category:
+        category_name   color  quantity_sold
+3   House T-Shirt F/S  Yellow           1481
+5   House T-Shirt H/S   Green            993
+10         Sweatshirt     Red           1954
+
+Q4 tie check: top 4 items per branch:
+     branch_name             sku                        item_name  quantity_sold
+415    Faridabad    SOCKS-CTN-5L    SOCKS CTN/LYC (U) - UNISEX 5L           2378
+414    Faridabad    SOCKS-CTN-4M    SOCKS CTN/LYC (U) - UNISEX 4M           2288
+416    Faridabad   SOCKS-CTN-6XL   SOCKS CTN/LYC (U) - UNISEX 6XL           1688
+236    Faridabad      S-TP-26X37             Track Pant (U)-26X37           1635
+816      Gurgaon    SOCKS-CTN-4M    SOCKS CTN/LYC (U) - UNISEX 4M            884
+817      Gurgaon    SOCKS-CTN-5L    SOCKS CTN/LYC (U) - UNISEX 5L            775
+815      Gurgaon    SOCKS-CTN-3S    SOCKS CTN/LYC (U) - UNISEX 3S            730
+681      Gurgaon      S-TP-22X29             Track Pant (U)-22X29            621
+1243       Noida   SOCKS-CTN-6XL   SOCKS CTN/LYC (U) - UNISEX 6XL            899
+1241       Noida    SOCKS-CTN-4M    SOCKS CTN/LYC (U) - UNISEX 4M            809
+1242       Noida    SOCKS-CTN-5L    SOCKS CTN/LYC (U) - UNISEX 5L            778
+1244       Noida  SOCKS-CTN-7XXL  SOCKS CTN/LYC (U) - UNISEX 7XXL            637
+
+Q4. Top 3 items per branch:
+     branch_name            sku                       item_name  quantity_sold
+415    Faridabad   SOCKS-CTN-5L   SOCKS CTN/LYC (U) - UNISEX 5L           2378
+414    Faridabad   SOCKS-CTN-4M   SOCKS CTN/LYC (U) - UNISEX 4M           2288
+416    Faridabad  SOCKS-CTN-6XL  SOCKS CTN/LYC (U) - UNISEX 6XL           1688
+816      Gurgaon   SOCKS-CTN-4M   SOCKS CTN/LYC (U) - UNISEX 4M            884
+817      Gurgaon   SOCKS-CTN-5L   SOCKS CTN/LYC (U) - UNISEX 5L            775
+815      Gurgaon   SOCKS-CTN-3S   SOCKS CTN/LYC (U) - UNISEX 3S            730
+1243       Noida  SOCKS-CTN-6XL  SOCKS CTN/LYC (U) - UNISEX 6XL            899
+1241       Noida   SOCKS-CTN-4M   SOCKS CTN/LYC (U) - UNISEX 4M            809
+1242       Noida   SOCKS-CTN-5L   SOCKS CTN/LYC (U) - UNISEX 5L            778
+
+Q5. ASP per SKU (first 10 of 479 ):
+             sku                                item_name category_name  total_sales_amount  quantity_sold      asp
+0  4060519209567   Adidas Shoes Black RUN BLACK- WHITE-13         Shoes            20135.49              9  2237.28
+1  4060519209598   Adidas Shoes Black RUN BLACK- WHITE-9k         Shoes           199733.75             88  2269.70
+2  4060519209604   Adidas Shoes Black RUN BLACK- WHITE-8k         Shoes           125237.66             74  1692.40
+3  4062056190872    Adidas Shoes Black RUN BLACK- WHITE-1         Shoes           259343.35            119  2179.36
+4  4062056190889  Adidas Shoes Black RUN BLACK- WHITE-10k         Shoes           279462.16            118  2368.32
+5  4062056190896  Adidas Shoes Black RUN BLACK- WHITE-12k         Shoes           361283.03            156  2315.92
+6  4062056190919    Adidas Shoes Black RUN BLACK- WHITE-3         Shoes           208969.65             94  2223.08
+7  4062056190926    Adidas Shoes Black RUN BLACK- WHITE-2         Shoes           245300.56            105  2336.20
+8  4062056190933  Adidas Shoes Black RUN BLACK- WHITE-11k         Shoes           270819.15            113  2396.63
+9  4062056190940    Adidas Shoes Black RUN BLACK- WHITE-4         Shoes           239099.61             99  2415.15
+
+Q5 check: the SKU with the zero-sales row:
+              sku                     item_name      category_name  total_sales_amount  quantity_sold     asp
+268  S-TS-FS-B-XL  House T-Shirt F/S (U)XL/Blue  House T-Shirt F/S             23160.0             53  436.98
+
+Q5 check: ASP summary:
+count     479.000000
+mean      684.865219
+std       417.774453
+min       106.570000
+25%       480.635000
+50%       584.870000
+75%       770.000000
+max      2752.860000
+Name: asp, dtype: float64
+
+Q3-Q5 results saved to the output folder.
